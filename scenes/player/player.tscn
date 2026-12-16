@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://ckdvemkn6du7e"]
+
+[ext_resource type="Script" uid="uid://db8h86tvlj0dr" path="res://scripts/player/player.gd" id="1_8afob"]
+
+[sub_resource type="Gradient" id="Gradient_8afob"]
+offsets = PackedFloat32Array(0, 0.34035087)
+colors = PackedColorArray(1, 0.92941177, 0.56078434, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_8afob"]
+gradient = SubResource("Gradient_8afob")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Gradient" id="Gradient_t1iyp"]
+offsets = PackedFloat32Array(0, 0.3754386, 0.67017543)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0.41884816, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_d3f7c"]
+gradient = SubResource("Gradient_t1iyp")
+width = 32
+height = 32
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="Gradient" id="Gradient_ktous"]
+offsets = PackedFloat32Array(0, 0.08173077, 0.5192308)
+colors = PackedColorArray(1, 0.5411765, 0.0627451, 1, 0.9019608, 0.44705883, 0.1254902, 1, 1, 0.1254902, 0.06666667, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_fh0xq"]
+gradient = SubResource("Gradient_ktous")
+
+[sub_resource type="Curve" id="Curve_8afob"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(0.38627452, 0.7460733), -1.3676417, -1.3676417, 0, 0, Vector2(0.67647064, 0.14921463), -1.6287961, -1.6287961, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[sub_resource type="CurveTexture" id="CurveTexture_7tdlr"]
+curve = SubResource("Curve_8afob")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_x50ei"]
+particle_flag_disable_z = true
+direction = Vector3(0, -1, 0)
+spread = 10.0
+initial_velocity_min = 90.0
+initial_velocity_max = 90.0
+gravity = Vector3(0, 0, 0)
+scale_min = 0.5
+scale_curve = SubResource("CurveTexture_7tdlr")
+color_ramp = SubResource("GradientTexture1D_fh0xq")
+turbulence_noise_scale = 10.0
+
+[sub_resource type="Gradient" id="Gradient_hmmd7"]
+offsets = PackedFloat32Array(0, 0.18947369, 1)
+colors = PackedColorArray(0.99358946, 0.9012882, 0.45660073, 1, 0.99607843, 0.9647059, 0.8156863, 0.19607843, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_l8bip"]
+gradient = SubResource("Gradient_hmmd7")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Player" type="CharacterBody2D" unique_id=1539388757]
+script = ExtResource("1_8afob")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1376881277]
+z_index = 4
+texture = SubResource("GradientTexture2D_8afob")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1518766101]
+amount = 36
+texture = SubResource("GradientTexture2D_d3f7c")
+lifetime = 0.7
+randomness = 0.4
+local_coords = true
+process_material = SubResource("ParticleProcessMaterial_x50ei")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1846298354]
+energy = 1.5
+texture = SubResource("GradientTexture2D_l8bip")
+texture_scale = 20.0
