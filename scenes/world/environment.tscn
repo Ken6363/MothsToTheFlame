@@ -2,15 +2,18 @@
 
 [ext_resource type="Texture2D" uid="uid://bd1wh5lxx50b3" path="res://assets/art/Environment.png" id="1_45ccj"]
 [ext_resource type="Script" uid="uid://dbsadb18301l2" path="res://scripts/world/grass_generation.gd" id="1_bv2si"]
+[ext_resource type="Shader" uid="uid://bl2kpvmjcwmdl" path="res://shaders/grass.gdshader" id="2_i6vpw"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_d3vhr"]
 light_mode = 2
 
-[sub_resource type="QuadMesh" id="QuadMesh_45ccj"]
-size = Vector2(16, 16)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bv2si"]
+shader = ExtResource("2_i6vpw")
+
+[sub_resource type="QuadMesh" id="QuadMesh_d3vhr"]
 
 [sub_resource type="MultiMesh" id="MultiMesh_45ccj"]
-mesh = SubResource("QuadMesh_45ccj")
+mesh = SubResource("QuadMesh_d3vhr")
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_gmlin"]
 light_mode = 2
@@ -41,7 +44,9 @@ script = ExtResource("1_bv2si")
 ground = NodePath("../Ground")
 
 [node name="Grass" type="MultiMeshInstance2D" parent="Background/Vegetation" unique_id=1642400805]
+material = SubResource("ShaderMaterial_bv2si")
 multimesh = SubResource("MultiMesh_45ccj")
+texture = ExtResource("1_45ccj")
 
 [node name="Ground" type="TileMapLayer" parent="Background" unique_id=2067333620]
 material = SubResource("CanvasItemMaterial_gmlin")
