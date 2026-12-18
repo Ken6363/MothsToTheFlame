@@ -25,4 +25,29 @@ The grass is displaying the whole sheet instead of just the part.
 
 I'll figure it out tomorrow, and do everything tomorrow, I guess.
 
-<img src="MdPictures/Dec16/grassglitch.png" alt="Picture of the grass glitching" width="800">
+<img src="MdPictures/Dec16/grassglitch.png" alt="Picture of the grass glitching" width="800px">
+
+## Dec 17: Speed running
+
+Submission is due tomorrow.
+
+I finally figured out the grass render issue.
+
+Well, not really, I configured a lot of variables,
+and I don't know which one made it work,
+but it works now.
+
+BUT The grass generation is really slow, and the grass isn't dense enough.
+I don't know why it looks like that, but it's fine for now.
+
+<img src="MdPictures/Dec17/grassnotdense.png" alt="Grass but not dense" width="800px">
+
+Ok nvm, fixed the issue, temperarily
+
+<img src="MdPictures/Dec17/grassfix.png">
+<img src="MdPictures/Dec17/grassfixed.png" width="800px">
+
+also added smooooth~ player movement
+
+<img src="MdPictures/Dec17/playermovement.png" width="500px">
+

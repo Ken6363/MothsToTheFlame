@@ -1,9 +1,9 @@
 extends Node2D
 
 @export var ground: TileMapLayer
-@export var world_size = Vector2(3000, 3000)
-@export_range(0.0, 1.0) var avrg_density = 0.8
-@export var sample_spacing = 12
+@export var world_size = Vector2(10000, 10000)
+@export_range(0.0, 1.0) var avrg_density = 1
+@export var sample_spacing = 6
 @onready var grass = $Grass
 
 func generate_grass() -> void:
@@ -14,7 +14,7 @@ func generate_grass() -> void:
 	# Create noise for grass
 	var grass_noise = FastNoiseLite.new()
 	grass_noise.seed = 13579
-	grass_noise.frequency = 0.0025
+	grass_noise.frequency = 0.0012
 	
 	# Create noise for moisture (0 == dead)
 	var moisture_noise = FastNoiseLite.new()
@@ -43,7 +43,7 @@ func generate_grass() -> void:
 			
 			# Get moisture value
 			var moisture = (moisture_noise.get_noise_2d(pos.x, pos.y) + 1.0) / 2.0
-			var moisture_value = lerp(0.65, 1.0, moisture)
+			var moisture_value = lerp(0.85, 1.0, moisture)
 			
 			# Totaling density
 			var density = avrg_density * terrain * patch_density * moisture_value
@@ -65,7 +65,7 @@ func generate_grass() -> void:
 	multi_mesh.transform_format = MultiMesh.TRANSFORM_2D
 	multi_mesh.use_custom_data = true
 	var quad = QuadMesh.new()
-	quad.size = Vector2(16, 16)
+	quad.size = Vector2(48, 48)
 	multi_mesh.mesh = quad
 	multi_mesh.instance_count = transforms.size()
 	

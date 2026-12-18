@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://ckdvemkn6du7e" path="res://scenes/player/player.tscn" id="1_0wkb6"]
 [ext_resource type="PackedScene" uid="uid://dj4gwcc0dht75" path="res://scenes/world/environment.tscn" id="2_mli2r"]
+[ext_resource type="PackedScene" uid="uid://wl3l28o04ehe" path="res://scripts/moth/moth.tscn" id="3_f8fyy"]
 
 [node name="Main" type="Node2D" unique_id=1657222743]
 
@@ -9,5 +10,12 @@
 z_index = 1
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=1060733585]
+zoom = Vector2(1.5, 1.5)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
 
 [node name="Environment" parent="." unique_id=1657921760 instance=ExtResource("2_mli2r")]
+
+[node name="Moth" parent="." unique_id=1658099871 node_paths=PackedStringArray("target") instance=ExtResource("3_f8fyy")]
+position = Vector2(50, 0)
+target = NodePath("../Player")
