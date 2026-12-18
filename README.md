@@ -10,3 +10,5 @@ A game about moths and a flame
 WASD or Arrow controls
 
 Made for Hack Club Program, **Taiyaki**'s Game Jam
+
+itch.io: https://k369.itch.io/moths-to-the-flame
