@@ -51,3 +51,4 @@ also added smooooth~ player movement
 
 <img src="MdPictures/Dec17/playermovement.png" width="500px">
 
+Added the actual moths, with movements attracting to the player

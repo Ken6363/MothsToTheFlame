@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="MothsToTheFlame"
-run/main_scene="uid://t18e16q25bfc"
+run/main_scene="uid://d08wcap2wfdjd"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
@@ -25,6 +25,10 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
+
+[global_group]
+
+moths=""
 
 [gui]
 

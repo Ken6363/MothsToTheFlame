@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://duc4qgkptpupy"]
+
+[ext_resource type="Script" uid="uid://b88ninbrkn32e" path="res://scripts/ui/time.gd" id="1_gtuoj"]
+[ext_resource type="Script" uid="uid://w7d0sgl4h8rm" path="res://scripts/ui/time_label.gd" id="2_81kcq"]
+
+[node name="UI" type="CanvasLayer" unique_id=1013117612]
+
+[node name="Control" type="Control" parent="." unique_id=1515481535]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Time" type="ProgressBar" parent="Control" unique_id=1282575084]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -400.0
+offset_right = 400.0
+offset_bottom = 50.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 50)
+max_value = 60.0
+step = 1.0
+show_percentage = false
+script = ExtResource("1_gtuoj")
+
+[node name="TimeLabel" type="Label" parent="Control" unique_id=2104433550]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 23.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 60)
+script = ExtResource("2_81kcq")

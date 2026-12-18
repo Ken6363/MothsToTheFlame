@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://d08wcap2wfdjd"]
+
+[ext_resource type="Script" uid="uid://bb7ud7lg8xe34" path="res://scripts/ui/main_menu.gd" id="1_tbt31"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_81kcq"]
+font_size = 100
+font_color = Color(0.79607844, 0.13725491, 0.06666667, 1)
+
+[node name="MainMenu" type="Control" unique_id=35863811]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tbt31")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2100226843]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=895769513]
+layout_mode = 2
+theme_override_constants/separation = 200
+alignment = 1
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer" unique_id=672042664]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Moths To The Flame"
+label_settings = SubResource("LabelSettings_81kcq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="Button" parent="CenterContainer/VBoxContainer" unique_id=2075214068]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_font_sizes/font_size = 64
+text = "Start"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/Start" to="." method="_on_start_pressed"]

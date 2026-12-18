@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://oodues5riqvv"
+path="res://.godot/imported/EDM Template Edit 1 Render 5(11).ogg-ccc91a826d4f2a061b102eb42e4c4975.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/ToTheFlame/Recorded/EDM Template Edit 1 Render 5(11).ogg"
+dest_files=["res://.godot/imported/EDM Template Edit 1 Render 5(11).ogg-ccc91a826d4f2a061b102eb42e4c4975.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

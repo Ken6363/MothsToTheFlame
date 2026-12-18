@@ -50,8 +50,8 @@ color_ramp = SubResource("GradientTexture1D_fh0xq")
 turbulence_noise_scale = 10.0
 
 [sub_resource type="Gradient" id="Gradient_hmmd7"]
-offsets = PackedFloat32Array(0, 0.18947369, 1)
-colors = PackedColorArray(0.99358946, 0.9012882, 0.45660073, 1, 0.99607843, 0.9647059, 0.8156863, 0.19607843, 1, 1, 1, 0)
+offsets = PackedFloat32Array(0, 0.08510638, 0.22695035, 1)
+colors = PackedColorArray(0.99215686, 0.9019608, 0.45490196, 1, 0.99607843, 0.9372549, 0.6627451, 0.27450982, 0.99607843, 0.9647059, 0.8156863, 0.078431375, 1, 1, 1, 0)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_l8bip"]
 gradient = SubResource("Gradient_hmmd7")

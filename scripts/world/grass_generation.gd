@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var ground: TileMapLayer
-@export var world_size = Vector2(10000, 10000)
+@export var world_size = Vector2(5000, 5000)
 @export_range(0.0, 1.0) var avrg_density = 1
 @export var sample_spacing = 6
 @onready var grass = $Grass
