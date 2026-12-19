@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Category" format=3 uid="uid://bey3t8n1kcab7"]
+
+[ext_resource type="Script" uid="uid://y28kyvjapq10" path="res://scripts/world/category.gd" id="1_vo5k4"]
+[ext_resource type="Script" uid="uid://cbky2h00sig8j" path="res://scripts/world/type.gd" id="2_gydrg"]
+[ext_resource type="Resource" uid="uid://ckioukb472bhx" path="res://resources/environment/types/light_grass.tres" id="3_y7k3l"]
+[ext_resource type="Resource" uid="uid://b3wkivvlnvh14" path="res://resources/environment/types/medium_grass.tres" id="4_frb6f"]
+[ext_resource type="Resource" uid="uid://dtu43fcy3nbe" path="res://resources/environment/types/dark_grass.tres" id="5_i3k4g"]
+
+[resource]
+script = ExtResource("1_vo5k4")
+categories = "Grass"
+types = Array[ExtResource("2_gydrg")]([ExtResource("3_y7k3l"), ExtResource("4_frb6f"), ExtResource("5_i3k4g")])
+metadata/_custom_type_script = "uid://y28kyvjapq10"

@@ -5,6 +5,7 @@
 
 [node name="Moth" type="CharacterBody2D" unique_id=1658099871 groups=["moths"]]
 script = ExtResource("1_wnxic")
+attraction_strength = 2.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1074527644]
 scale = Vector2(0.3, 0.3)

@@ -2,15 +2,15 @@ shader_type canvas_item;
 
 render_mode light_only;
 
-varying float grass_variation;
+varying float grass_type;
 
 void vertex() {
-	grass_variation = INSTANCE_CUSTOM.r;
+	grass_type = INSTANCE_CUSTOM.r;
 }
 
 void fragment() {
 	// Reads grass variation
-	float variation = grass_variation;
+	float variation = grass_type;
 	vec2 cell_size = vec2(1.0 / 8.0, 1.0 / 8.0);
 	float row = 1.0;
 	float column = variation;

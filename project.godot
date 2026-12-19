@@ -13,6 +13,7 @@ config_version=5
 config/name="MothsToTheFlame"
 run/main_scene="uid://d08wcap2wfdjd"
 config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.24705882, 0.03137255, 0.03529412, 0.80784315)
 config/icon="res://icon.svg"
 
 [display]

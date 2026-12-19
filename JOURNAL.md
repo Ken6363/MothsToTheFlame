@@ -3,7 +3,9 @@
 ## Dec 14: Start of the game
 Started the project, intialized some stuff, brainstormed for a bit
 Sketched a flame asset for the player
+
 **Total time taken: 5 mins**
+
 ***Art time: 5 mins***
 
 ## Dec 15: Added player, map, basic things
@@ -50,8 +52,8 @@ I don't know why it looks like that, but it's fine for now.
 
 Ok nvm, fixed the issue
 
-<img src="MdPictures/Dec17/grassfix.png">
-<img src="MdPictures/Dec17/grassfixed.png" width="800px">
+<img src="MdPictures/Dec17/grassfix.png" width="300px">
+<img src="MdPictures/Dec17/grassfixed.png" width="500px">
 
 also added smooooth~ player movement
 
@@ -61,11 +63,36 @@ Added the actual moths, with movements attracting to the player
 
 Added a basic start menu and a timer, added more moths
 
+<img src="MdPictures/Dec17/basicmenu.png" width="500px" alt="The menu">
+<img src="MdPictures/Dec17/mothsexample.jpg" width="400px" alt="Example of The Moth">
+
 **Total time taken: 3 hours 10 mins**
+
 ***Total Art time: 20 mins***
 
-## Dec 18
+## Dec 18: Morning
 Uploaded to itch.io,
 Updated the README and JOURNAL
 
 **Total time of this project till now: 6 hours 50 mins + 25 mins = 7 hours 15 mins**
+
+## Dec 18: Afternoon
+YES! Taiyaki's game jam is extended till sunday.
+
+Worked on the grass generation system a LOT
+Changed the system for diffrent types of grass from plain rng generation to terrain based.
+Used Resources with a clear environment structure.
+This is so that I can reuse this system easily for other generated things later.
+
+- Categories of generated things (Grass, and later: trees, rocks, etc) ->
+- Types of the same things(light grass, medium grass, dark grass, etc) ->
+- Array of weights for each type on a certain terrain
+
+I also revised the terrain based on this system.
+
+<img src="MdPictures/Dec18/ExampleType.png" width="150px" alt="Example of a type">
+<img src="MdPictures/Dec18/RevisedMap.png" width="300px" alt="The Revised Map">
+<img src="MdPictures/Dec18/MapGenExample.png" width="500px" alt="Example of the new terrain map generation">
+
+The last image shows the top half being a different biome from the bottom
+
