@@ -9,6 +9,9 @@
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bv2si"]
 shader = ExtResource("2_i6vpw")
+shader_parameter/sway_amount = 0.06
+shader_parameter/sway_speed = 2.5
+shader_parameter/sway_frequency = 4.0
 
 [sub_resource type="QuadMesh" id="QuadMesh_d3vhr"]
 size = Vector2(0.16, 0.16)

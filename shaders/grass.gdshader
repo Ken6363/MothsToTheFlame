@@ -2,6 +2,10 @@ shader_type canvas_item;
 
 render_mode light_only;
 
+uniform float sway_amount = 0.06;
+uniform float sway_speed = 2.5;
+uniform float sway_frequency = 4;
+
 varying float grass_type;
 
 void vertex() {
@@ -16,7 +20,11 @@ void fragment() {
 	float column = variation;
 	
 	// map UV
-	vec2 sprite_uv = UV * cell_size + vec2(column, row) * cell_size;
+	vec2 local_uv = UV;
+	local_uv.x += sin(local_uv.y * sway_frequency + TIME * sway_speed) * sway_amount;
+	local_uv = clamp(local_uv, vec2(0.01), vec2(0.99));
+	
+	vec2 sprite_uv = (local_uv + vec2(column, row)) * cell_size;
 	COLOR = texture(TEXTURE, sprite_uv);
 }
 

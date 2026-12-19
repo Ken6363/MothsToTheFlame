@@ -82,7 +82,7 @@ func generate_grass() -> void:
 			
 			# Append Everything
 			transforms.append(Transform2D(x_axis, y_axis, pos))
-			wind.append(rng.randf())
+			wind.append(0.5)
 			types.append(grass_type.type_id)
 	
 	var multi_mesh = MultiMesh.new()

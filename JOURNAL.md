@@ -97,3 +97,10 @@ I also revised the terrain based on this system.
 The last image shows the top half being a different biome from the bottom
 
 **Total time taken: 3 hours 15 mins** *(Total time from start: 10 hours 5 mins + 25 mins = 10 hours 30 mins)*
+
+## Dec 19: On a road trip
+
+Currently on a road trip to calgary
+
+Added wavy grass. Spent time tinkering with the settings
+The effect is kind of subtle right now because there only grass.
