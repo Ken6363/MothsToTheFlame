@@ -1,7 +1,7 @@
 extends Node2D
 
 @export var ground: TileMapLayer
-@export var world_size = Vector2(5000, 5000)
+@export var world_size = Vector2(10000, 10000)
 @export_range(0.0, 1.0) var avrg_density = 1
 @export var sample_spacing = 10
 
@@ -13,7 +13,7 @@ func choose_grass_type(terrain_id: int, rng: RandomNumberGenerator) -> Type:
 	
 	# Calculate total weight
 	for type in category.types:
-		if terrain_id >= type.weights.size():
+		if terrain_id < 0 or terrain_id >= type.weights.size():
 			continue
 		total_weight += type.weights[terrain_id]
 	if total_weight <= 0.0:

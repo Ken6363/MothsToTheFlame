@@ -74,7 +74,7 @@ Added a basic start menu and a timer, added more moths
 Uploaded to itch.io,
 Updated the README and JOURNAL
 
-**Total time of this project till now: 6 hours 50 mins + 25 mins = 7 hours 15 mins**
+**Total time from the start: 6 hours 50 mins + 25 mins = 7 hours 15 mins**
 
 ## Dec 18: Afternoon
 YES! Taiyaki's game jam is extended till sunday.
@@ -96,3 +96,4 @@ I also revised the terrain based on this system.
 
 The last image shows the top half being a different biome from the bottom
 
+**Total time taken: 3 hours 15 mins** *(Total time from start: 10 hours 5 mins + 25 mins = 10 hours 30 mins)*

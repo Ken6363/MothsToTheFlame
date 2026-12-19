@@ -1,11 +1,11 @@
 extends ProgressBar
 
-@export var time = 0.0
+@export var time = 60.0
 var running = true
 
 func _process(delta: float) -> void:
 	if not running:
 		return
-	time += delta
+	time -= delta
 	var seconds = int(time)
 	value = seconds
