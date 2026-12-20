@@ -141,3 +141,8 @@ The time ui stuffs are fixed.
 Currently 12am, still working.
 
 Basically finished the scripts for the stats to be tracked.
+
+Finished all of the scripts and the stat screen.
+
+<img src="MdPictures/Dec19/StatsScreen.png" Width="800px">
+

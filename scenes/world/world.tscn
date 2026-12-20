@@ -24,19 +24,19 @@ position_smoothing_speed = 10.0
 [node name="Environment" parent="." unique_id=1657921760 instance=ExtResource("3_t5ptc")]
 
 [node name="Moth" parent="." unique_id=1658099871 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]
-position = Vector2(100, 0)
+position = Vector2(200, 200)
 target = NodePath("../Player")
 
 [node name="Moth2" parent="." unique_id=1521693235 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]
-position = Vector2(-200, 0)
+position = Vector2(-200, -200)
 target = NodePath("../Player")
 
 [node name="Moth3" parent="." unique_id=53837389 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]
-position = Vector2(300, 0)
+position = Vector2(400, -100)
 target = NodePath("../Player")
 
 [node name="Moth4" parent="." unique_id=2125204503 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]
-position = Vector2(-400, 0)
+position = Vector2(-400, 100)
 target = NodePath("../Player")
 
 [node name="Moth5" parent="." unique_id=519060904 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]

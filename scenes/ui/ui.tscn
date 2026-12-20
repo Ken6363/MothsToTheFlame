@@ -2,6 +2,13 @@
 
 [ext_resource type="Script" uid="uid://bs3mdfmpkuabw" path="res://scripts/ui/control.gd" id="1_aac20"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_u7n8c"]
+font_size = 100
+font_color = Color(0.79607844, 0.13725491, 0.06666667, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_f5cxw"]
+font_size = 32
+
 [node name="UI" type="CanvasLayer" unique_id=1013117612]
 
 [node name="Control" type="Control" parent="." unique_id=1515481535 groups=["control"]]
@@ -39,31 +46,75 @@ offset_top = -23.0
 offset_right = 40.0
 grow_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(-32, -32)
+offset_transform_position = Vector2(64, -48)
 
 [node name="StatsScreen" type="Control" parent="." unique_id=98925252]
+visible = false
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="ColorRect" type="ColorRect" parent="StatsScreen" unique_id=1992766492]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Title" type="Label" parent="StatsScreen" unique_id=1244041958]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="CenterContainer" type="CenterContainer" parent="StatsScreen" unique_id=1166795682]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
-[node name="Label2" type="Label" parent="StatsScreen" unique_id=1779950628]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="VBoxContainer" type="VBoxContainer" parent="StatsScreen/CenterContainer" unique_id=1548867865]
+layout_mode = 2
+theme_override_constants/separation = 80
+alignment = 1
 
-[node name="Label3" type="Label" parent="StatsScreen" unique_id=1757914001]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="Label" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=127921002]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Moths To The Flame"
+label_settings = SubResource("LabelSettings_u7n8c")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TotalTime" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=1264133614]
+layout_mode = 2
+text = "You lived for --- seconds"
+label_settings = SubResource("LabelSettings_f5cxw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MothsFollowing" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=227993106]
+layout_mode = 2
+text = "--- moths were following you"
+label_settings = SubResource("LabelSettings_f5cxw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MothsFollowed" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=822459539]
+layout_mode = 2
+text = "--- moths followed you in total"
+label_settings = SubResource("LabelSettings_f5cxw")
+horizontal_alignment = 1
+
+[node name="MothsBurned" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=1787175610]
+layout_mode = 2
+text = "You burned --- moths"
+label_settings = SubResource("LabelSettings_f5cxw")
+horizontal_alignment = 1
+
+[node name="MothsLeft" type="Label" parent="StatsScreen/CenterContainer/VBoxContainer" unique_id=929656989]
+layout_mode = 2
+label_settings = SubResource("LabelSettings_f5cxw")
+horizontal_alignment = 1
+vertical_alignment = 1
