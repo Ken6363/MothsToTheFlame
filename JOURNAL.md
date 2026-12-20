@@ -132,3 +132,7 @@ There is an issue of the moths and the timer already loaded before the grass loa
 This means that time and stuff is shaved away from the start of the world.
 I have fixed the Moths loading using the VisibleOnScreenTimer,
 but havent fixed the timers yet.
+I changed the two time scripts and combined them in the control node.
+
+I'm implementing the stats screen.
+The time ui stuffs are fixed.

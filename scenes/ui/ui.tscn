@@ -32,16 +32,38 @@ show_percentage = false
 
 [node name="TimeLabel" type="Label" parent="Control" unique_id=2104433550]
 layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -20.0
-offset_right = 20.0
-offset_bottom = 23.0
-grow_horizontal = 2
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 40.0
+grow_vertical = 0
 offset_transform_enabled = true
-offset_transform_position = Vector2(0, 60)
+offset_transform_position = Vector2(-32, -32)
 
-[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="Control" unique_id=34629646]
+[node name="StatsScreen" type="Control" parent="." unique_id=98925252]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[connection signal="screen_entered" from="Control/VisibleOnScreenNotifier2D" to="Control" method="_on_visible_on_screen"]
+[node name="ColorRect" type="ColorRect" parent="StatsScreen" unique_id=1992766492]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="StatsScreen" unique_id=1244041958]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Label2" type="Label" parent="StatsScreen" unique_id=1779950628]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Label3" type="Label" parent="StatsScreen" unique_id=1757914001]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0

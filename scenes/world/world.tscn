@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://ckdvemkn6du7e" path="res://scenes/player/player.tscn" id="2_v5dby"]
 [ext_resource type="PackedScene" uid="uid://dj4gwcc0dht75" path="res://scenes/world/environment.tscn" id="3_t5ptc"]
 [ext_resource type="PackedScene" uid="uid://wl3l28o04ehe" path="res://scenes/moth/moth.tscn" id="4_bq33v"]
+[ext_resource type="Script" uid="uid://cpvlpl5qcwp08" path="res://scripts/moth/moths_spawner.gd" id="6_t5ptc"]
 
 [node name="World" type="Node2D" unique_id=1113042421]
 visible = false
@@ -53,3 +54,8 @@ target = NodePath("../Player")
 [node name="Moth8" parent="." unique_id=10906469 node_paths=PackedStringArray("target") instance=ExtResource("4_bq33v")]
 position = Vector2(-400, -500)
 target = NodePath("../Player")
+
+[node name="MothsSpawner" type="Node2D" parent="." unique_id=1907885675 node_paths=PackedStringArray("player")]
+script = ExtResource("6_t5ptc")
+moth_scene = ExtResource("4_bq33v")
+player = NodePath("../Player")

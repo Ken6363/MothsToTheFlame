@@ -18,7 +18,7 @@ func start_game() -> void:
 	world = WORLD_SCENE.instantiate()
 	world.hide()
 	add_child(world)
-	await world.get_node("Environment/BackGround/GrassGenerator").generate()
+	await world.generate()
 	world.show()
 	
 	print("WORLD GENERATION FINISHED")

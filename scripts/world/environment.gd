@@ -5,4 +5,3 @@ extends Node2D
 func generate() -> void:
 	await grass_generator.generate()
 	return
-	
