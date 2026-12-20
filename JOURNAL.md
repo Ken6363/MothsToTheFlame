@@ -106,7 +106,25 @@ Added wavy grass. Spent time tinkering with the settings
 The effect is kind of subtle right now because there only grass.
 Not really a big visual change.
 
-Completely flipped the organization structure of the game up side down.
+Completely flipped the organization structure of the game upside down.
 Well, more like right side up,
-because it is now much more organized,
-and usable.
+because it is now much more organized and usable.
+
+Main Changes:
+- Main Scene switching -> One Main Scene Manager
+- [Main -> (Player, Moths, UI, Environment, etc), (Main Menu)]
+-> [Main -> ((World(Player, Environment, Moths, ), Main Menu, Loading Screen))]
+- Also added a Loading screen(Was not working)
+
+During this Overhaul, I kept on running into problems but its fine now.
+
+I also changed the graphics a bit,
+because there was a bug where the darkness disapeered and stopped looking dark.
+
+<img src="MdPictures/Dec19/ChangedGraphics.png" Width="800px">
+
+Made a beautiful flame animation for the loading screen.
+Fixed the issue of the loading screen not working.
+
+<img src="MdPictures/Dec19/LoadingScreen.png" Width="800px">
+

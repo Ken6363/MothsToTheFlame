@@ -1,10 +1,96 @@
 [gd_scene format=3 uid="uid://t18e16q25bfc"]
 
 [ext_resource type="Script" uid="uid://cbuixj3xw2fhx" path="res://scripts/main.gd" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://dodeoni827cw5" path="res://assets/art/Flame-Sheet.png" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://d08wcap2wfdjd" path="res://scenes/ui/main_menu.tscn" id="3_tbgi4"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_jyhfs"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tbgi4"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tefeu"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6xl0"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tipki"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_85g3d"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_choun"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ya4ey"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eb6dy"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_trceg"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a8y0u"]
+atlas = ExtResource("3_sugp2")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0wfyh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jyhfs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tbgi4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tefeu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o6xl0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tipki")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_85g3d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_choun")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ya4ey")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eb6dy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_trceg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a8y0u")
+}],
+"loop": 2,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="LabelSettings" id="LabelSettings_0wfyh"]
-font_size = 80
+font_size = 60
 
 [node name="Main" type="Node" unique_id=186532444]
 script = ExtResource("1_sugp2")
@@ -23,19 +109,33 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="CenterContainer" type="CenterContainer" parent="LoadingScreen" unique_id=1713097931]
-anchors_preset = 15
+[node name="HBoxContainer" type="HBoxContainer" parent="LoadingScreen" unique_id=1748427732]
+anchors_preset = 12
+anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = -110.0
 grow_horizontal = 2
-grow_vertical = 2
+grow_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(100, -10)
+theme_override_constants/separation = 0
 
-[node name="VBoxContainer" type="VBoxContainer" parent="LoadingScreen/CenterContainer" unique_id=872923306]
+[node name="BoxContainer" type="BoxContainer" parent="LoadingScreen/HBoxContainer" unique_id=1556827281]
+custom_minimum_size = Vector2(128, 64)
 layout_mode = 2
 
-[node name="Label" type="Label" parent="LoadingScreen/CenterContainer/VBoxContainer" unique_id=1305206953]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LoadingScreen/HBoxContainer/BoxContainer" unique_id=163180223]
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_0wfyh")
+autoplay = "default"
+frame_progress = 0.34457192
+
+[node name="Label" type="Label" parent="LoadingScreen/HBoxContainer" unique_id=1305206953]
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(-32, -20)
 text = "Loading..."
 label_settings = SubResource("LabelSettings_0wfyh")
 horizontal_alignment = 1
-vertical_alignment = 1
+vertical_alignment = 3

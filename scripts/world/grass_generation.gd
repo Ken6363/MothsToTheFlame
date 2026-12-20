@@ -40,6 +40,8 @@ func choose_grass_type(terrain_id: int, rng: RandomNumberGenerator) -> Type:
 	
 
 func generate_grass() -> void:
+	await get_tree().process_frame
+	print("STARTING GRASS GENERATION")
 	# random #s
 	var rng = RandomNumberGenerator.new()
 	rng.seed = 13579
@@ -86,6 +88,8 @@ func generate_grass() -> void:
 			transforms.append(Transform2D(x_axis, y_axis, pos))
 			wind.append(0.5)
 			types.append(grass_type.type_id)
+			
+		await get_tree().process_frame
 	
 	var multi_mesh = MultiMesh.new()
 	multi_mesh.transform_format = MultiMesh.TRANSFORM_2D
@@ -102,7 +106,8 @@ func generate_grass() -> void:
 	print("grass: ", transforms.size())
 
 func generate() -> void:
-	generate_grass()
+	await generate_grass()
+	return
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

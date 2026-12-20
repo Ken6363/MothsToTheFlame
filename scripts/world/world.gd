@@ -1,7 +1,7 @@
 extends Node2D
 
-@onready var environment = $Environment
+@onready var generator = $Environment/BackGround/GrassGenerator
 
-func _ready() -> void:
-	environment.generate()
-	
+func generate() -> void:
+	await generator.generate()
+	return
