@@ -136,3 +136,8 @@ I changed the two time scripts and combined them in the control node.
 
 I'm implementing the stats screen.
 The time ui stuffs are fixed.
+
+## Dec 20: Overnight
+Currently 12am, still working.
+
+Basically finished the scripts for the stats to be tracked.

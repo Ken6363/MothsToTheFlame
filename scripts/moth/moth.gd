@@ -14,8 +14,11 @@ extends CharacterBody2D
 
 var wander_direction = Vector2.ZERO
 var seen = false
+var following = false
+var followed = false
 
 func burn() -> void:
+	get_tree().call_group("control", "moth_burned", randf_range(0, 3))
 	queue_free()
 
 func _ready() -> void:
@@ -35,7 +38,17 @@ func _physics_process(delta: float) -> void:
 	var attraction = Vector2.ZERO
 	
 	if distance_to_flame < attraction_range:
+		if not following:
+			if not followed:
+				followed = true
+				get_tree().call_group("control", "new_moth")
+			else:
+				get_tree().call_group("control", "moth_return")
+			following = true
 		attraction = to_flame.normalized() * attraction_strength
+	elif following:
+		following = false
+		get_tree().call_group("control", "moth_left")
 	
 	# calculate seperation from other moths
 	var separation = Vector2.ZERO

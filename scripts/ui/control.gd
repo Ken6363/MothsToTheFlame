@@ -14,7 +14,7 @@ var time_added := 0.0
 var running = false
 
 var moths_with_player = 0
-var moths_recruited = 0
+var moths_total = 0
 var moths_burned = 0
 
 func start_time() -> void:
@@ -24,13 +24,23 @@ func update_ui() -> void:
 	time_bar.value = time_left
 	time_label.text = str(int(ceil(time_left))) + " seconds"
 
-func add_time(amount: float) -> void:
-	if not running:
-		return
+func moth_burned(amount: float) -> void:
 	time_added += amount
 	moths_burned += 1
+	moths_with_player -= 1
 	# time_bar.max_value += amount
 	update_ui()
+
+func new_moth() -> void:
+	moths_with_player += 1
+	moths_total += 1
+
+func moth_left() -> void:
+	moths_with_player -= 1
+
+func moth_return() -> void:
+	moths_with_player += 1
+
 
 func _ready() -> void:
 	time_left = total_time - time
