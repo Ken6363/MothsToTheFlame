@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://t18e16q25bfc"]
+
+[ext_resource type="Script" uid="uid://cbuixj3xw2fhx" path="res://scripts/main.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://d08wcap2wfdjd" path="res://scenes/ui/main_menu.tscn" id="3_tbgi4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0wfyh"]
+font_size = 80
+
+[node name="Main" type="Node" unique_id=186532444]
+script = ExtResource("1_sugp2")
+
+[node name="MainMenu" parent="." unique_id=35863811 instance=ExtResource("3_tbgi4")]
+
+[node name="LoadingScreen" type="CanvasLayer" parent="." unique_id=94822696]
+layer = 2
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="LoadingScreen" unique_id=1163128529]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="LoadingScreen" unique_id=1713097931]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LoadingScreen/CenterContainer" unique_id=872923306]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="LoadingScreen/CenterContainer/VBoxContainer" unique_id=1305206953]
+layout_mode = 2
+text = "Loading..."
+label_settings = SubResource("LabelSettings_0wfyh")
+horizontal_alignment = 1
+vertical_alignment = 1

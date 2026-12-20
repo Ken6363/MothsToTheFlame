@@ -3,7 +3,11 @@
 [ext_resource type="Script" uid="uid://dideighc7f1ss" path="res://scripts/moth/moth.gd" id="1_wnxic"]
 [ext_resource type="Texture2D" uid="uid://dpa117rdrk75" path="res://assets/art/moth.png" id="2_7atxc"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_v5dby"]
+light_mode = 2
+
 [node name="Moth" type="CharacterBody2D" unique_id=1658099871 groups=["moths"]]
+material = SubResource("CanvasItemMaterial_v5dby")
 script = ExtResource("1_wnxic")
 attraction_strength = 2.0
 

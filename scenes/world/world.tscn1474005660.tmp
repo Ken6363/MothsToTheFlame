@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bdklwp6f2w0g2"]
+
+[ext_resource type="PackedScene" uid="uid://duc4qgkptpupy" path="res://scenes/ui/ui.tscn" id="1_6m72w"]
+[ext_resource type="Script" uid="uid://fciyb7f1vha6" path="res://scripts/world/world.gd" id="1_v5dby"]
+[ext_resource type="PackedScene" uid="uid://ckdvemkn6du7e" path="res://scenes/player/player.tscn" id="2_v5dby"]
+[ext_resource type="PackedScene" uid="uid://dj4gwcc0dht75" path="res://scenes/world/environment.tscn" id="3_t5ptc"]
+[ext_resource type="PackedScene" uid="uid://wl3l28o04ehe" path="res://scenes/moth/moth.tscn" id="4_bq33v"]
+
+[node name="World" type="Node2D" unique_id=1113042421]
+script = ExtResource("1_v5dby")
+
+[node name="UI" parent="." unique_id=1013117612 instance=ExtResource("1_6m72w")]
+
+[node name="Player" parent="." unique_id=1539388757 instance=ExtResource("2_v5dby")]
+z_index = 1
+
+[node name="Camera2D2" type="Camera2D" parent="Player" unique_id=966726774]
+zoom = Vector2(1.5, 1.5)
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+
+[node name="Environment" parent="." unique_id=1657921760 instance=ExtResource("3_t5ptc")]
+
+[node name="Moth" parent="." unique_id=1658099871 instance=ExtResource("4_bq33v")]
+position = Vector2(100, 0)
+
+[node name="Moth2" parent="." unique_id=1521693235 instance=ExtResource("4_bq33v")]
+position = Vector2(-200, 0)
+
+[node name="Moth3" parent="." unique_id=53837389 instance=ExtResource("4_bq33v")]
+position = Vector2(300, 0)
+
+[node name="Moth4" parent="." unique_id=2125204503 instance=ExtResource("4_bq33v")]
+position = Vector2(-400, 0)
+
+[node name="Moth5" parent="." unique_id=519060904 instance=ExtResource("4_bq33v")]
+position = Vector2(-100, 500)
+
+[node name="Moth6" parent="." unique_id=1674023427 instance=ExtResource("4_bq33v")]
+position = Vector2(200, -500)
+
+[node name="Moth7" parent="." unique_id=64683831 instance=ExtResource("4_bq33v")]
+position = Vector2(300, 500)
+
+[node name="Moth8" parent="." unique_id=10906469 instance=ExtResource("4_bq33v")]
+position = Vector2(-400, -500)

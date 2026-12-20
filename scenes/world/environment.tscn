@@ -2,10 +2,12 @@
 
 [ext_resource type="Texture2D" uid="uid://bd1wh5lxx50b3" path="res://assets/art/Environment.png" id="1_45ccj"]
 [ext_resource type="Script" uid="uid://dbsadb18301l2" path="res://scripts/world/grass_generation.gd" id="1_bv2si"]
+[ext_resource type="Script" uid="uid://hydefsmwv1bc" path="res://scripts/world/environment.gd" id="1_mf8et"]
 [ext_resource type="Resource" uid="uid://bey3t8n1kcab7" path="res://resources/environment/catergories/grass.tres" id="2_d3vhr"]
 [ext_resource type="Shader" uid="uid://bl2kpvmjcwmdl" path="res://shaders/grass.gdshader" id="2_i6vpw"]
 
-[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_i6vpw"]
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_mf8et"]
+light_mode = 2
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_bv2si"]
 shader = ExtResource("2_i6vpw")
@@ -52,22 +54,24 @@ sources/0 = SubResource("TileSetAtlasSource_bv2si")
 [sub_resource type="Environment" id="Environment_45ccj"]
 
 [node name="Environment" type="Node2D" unique_id=1657921760]
+script = ExtResource("1_mf8et")
 
-[node name="Background" type="Node2D" parent="." unique_id=718309113]
+[node name="BackGround" type="Node2D" parent="." unique_id=1673191135]
+material = SubResource("CanvasItemMaterial_mf8et")
 
-[node name="Vegetation" type="Node2D" parent="Background" unique_id=1373087113 node_paths=PackedStringArray("ground")]
-material = SubResource("CanvasItemMaterial_i6vpw")
+[node name="GrassGenerator" type="Node2D" parent="BackGround" unique_id=1373087113 node_paths=PackedStringArray("ground")]
 script = ExtResource("1_bv2si")
 ground = NodePath("../Ground")
 category = ExtResource("2_d3vhr")
 
-[node name="Grass" type="MultiMeshInstance2D" parent="Background/Vegetation" unique_id=1642400805]
+[node name="Grass" type="MultiMeshInstance2D" parent="BackGround/GrassGenerator" unique_id=1642400805]
 texture_filter = 1
 material = SubResource("ShaderMaterial_bv2si")
 multimesh = SubResource("MultiMesh_45ccj")
 texture = ExtResource("1_45ccj")
 
-[node name="Ground" type="TileMapLayer" parent="Background" unique_id=2067333620]
+[node name="Ground" type="TileMapLayer" parent="BackGround" unique_id=2067333620]
+visible = false
 modulate = Color(0.55384004, 0.7271809, 0.57482153, 1)
 show_behind_parent = true
 material = SubResource("CanvasItemMaterial_y2swp")

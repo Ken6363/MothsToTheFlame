@@ -104,3 +104,9 @@ Currently on a road trip to calgary
 
 Added wavy grass. Spent time tinkering with the settings
 The effect is kind of subtle right now because there only grass.
+Not really a big visual change.
+
+Completely flipped the organization structure of the game up side down.
+Well, more like right side up,
+because it is now much more organized,
+and usable.
