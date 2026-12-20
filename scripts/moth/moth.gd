@@ -13,6 +13,7 @@ extends CharacterBody2D
 @export var attraction_range = 350.0
 
 var wander_direction = Vector2.ZERO
+var seen = false
 
 func burn() -> void:
 	queue_free()
@@ -22,6 +23,8 @@ func _ready() -> void:
 	wander_direction = Vector2.RIGHT.rotated(randf_range(0, TAU))
 
 func _physics_process(delta: float) -> void:
+	if not seen:
+		return
 	if target == null:
 		return
 	
@@ -57,3 +60,5 @@ func _physics_process(delta: float) -> void:
 	
 	move_and_slide()
 	
+func _on_visible_on_screen() -> void:
+	seen = true

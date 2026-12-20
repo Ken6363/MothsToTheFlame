@@ -41,7 +41,6 @@ func choose_grass_type(terrain_id: int, rng: RandomNumberGenerator) -> Type:
 
 func generate_grass() -> void:
 	await get_tree().process_frame
-	print("STARTING GRASS GENERATION")
 	# random #s
 	var rng = RandomNumberGenerator.new()
 	rng.seed = 13579

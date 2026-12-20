@@ -128,3 +128,7 @@ Fixed the issue of the loading screen not working.
 
 <img src="MdPictures/Dec19/LoadingScreen.png" Width="800px">
 
+There is an issue of the moths and the timer already loaded before the grass loading is done.
+This means that time and stuff is shaved away from the start of the world.
+I have fixed the Moths loading using the VisibleOnScreenTimer,
+but havent fixed the timers yet.

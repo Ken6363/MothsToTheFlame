@@ -5,7 +5,7 @@ const WORLD_SCENE = preload("res://scenes/world/world.tscn")
 @onready var main_menu = $MainMenu
 @onready var loading_screen = $LoadingScreen
 
-var world: Node2D
+var world
 
 func start_game() -> void:
 	print("start")
