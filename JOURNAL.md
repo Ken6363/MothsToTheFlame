@@ -146,3 +146,5 @@ Finished all of the scripts and the stat screen.
 
 <img src="MdPictures/Dec19/StatsScreen.png" Width="800px">
 
+And ofcourse, I fell asleep, and was late to submit by 30 mins.
+
