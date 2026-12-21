@@ -4,7 +4,7 @@
 Started the project, intialized some stuff, brainstormed for a bit
 Sketched a flame asset for the player
 
-**Total time taken: 5 mins**
+**Time taken: 5 mins**
 
 ***Art time: 5 mins***
 
@@ -21,7 +21,9 @@ With noise generators to determine the grass generation.
 <img src="MdPictures/Dec15/flame.png" alt="Picture of the flame sprite">
 <img src="MdPictures/Dec15/gamedec15.png" alt="Picture of the game at the current stage" width="800px">
 
-**Total time taken: 2 hours 35 mins**
+**Time taken: 2 hours 35 mins**
+
+*Total time from the start: 2 hours 40 mins + 5 mins = 2 hours 45 mins*
 
 ## Dec 16: Grass generation changes
 
@@ -33,7 +35,9 @@ I'll figure it out tomorrow, and do everything tomorrow, I guess.
 
 <img src="MdPictures/Dec16/grassglitch.png" alt="Picture of the grass glitching" width="800px">
 
-**Total time taken: 1 hour**
+**Time taken: 1 hour**
+
+*Total time from the start: 3 hours 40 mins + 5 mins = 3 hours 45 mins*
 
 ## Dec 17: Speed running
 
@@ -66,15 +70,19 @@ Added a basic start menu and a timer, added more moths
 <img src="MdPictures/Dec17/basicmenu.png" width="500px" alt="The menu">
 <img src="MdPictures/Dec17/mothsexample.jpg" width="400px" alt="Example of The Moth">
 
-**Total time taken: 3 hours 10 mins**
+**Time taken: 3 hours 10 mins**
 
-***Total Art time: 20 mins***
+***Art time: 20 mins***
+
+*Total time from the start: 6 hours 50 mins + 25 mins = 7 hours 15 mins*
 
 ## Dec 18: Morning
 Uploaded to itch.io,
-Updated the README and JOURNAL
+Updated the README and JOURNAL.
 
-**Total time from the start: 6 hours 50 mins + 25 mins = 7 hours 15 mins**
+*This was supposed to be the deadline*
+
+*Total time from the start: 6 hours 50 mins + 25 mins = 7 hours 15 mins*
 
 ## Dec 18: Afternoon
 YES! Taiyaki's game jam is extended till sunday.
@@ -96,7 +104,9 @@ I also revised the terrain based on this system.
 
 The last image shows the top half being a different biome from the bottom
 
-**Total time taken: 3 hours 15 mins** *(Total time from start: 10 hours 5 mins + 25 mins = 10 hours 30 mins)*
+**Time taken: 3 hours 20 mins**
+
+*Total time from start: 10 hours 10 mins + 25 mins = 10 hours 35 mins*
 
 ## Dec 19: On a road trip
 
@@ -137,7 +147,14 @@ I changed the two time scripts and combined them in the control node.
 I'm implementing the stats screen.
 The time ui stuffs are fixed.
 
+**Time taken: 5 hours 20 mins**
+
+***Art time: 35 mins***
+
+*Total time from start: 15 hours 30 mins + 1 hour = 16 hours 30 mins* 
+
 ## Dec 20: Overnight
+
 Currently 12am, still working.
 
 Basically finished the scripts for the stats to be tracked.
@@ -146,5 +163,21 @@ Finished all of the scripts and the stat screen.
 
 <img src="MdPictures/Dec19/StatsScreen.png" Width="800px">
 
-And ofcourse, I fell asleep, and was late to submit by 30 mins.
+And of course, I fell asleep, and was late to submit by 30 mins.
+
+**Time taken: 1 hour 40 mins**
+
+*Total time from start: 17 hours 10 mins + 1 hour = 18 hours 10 mins*
+
+## Dec 21: Organizing the README and 
+
+To be honest, I don't want to work on this right now.
+
+Why? Probably because I didn't submit to the Jam on time.
+
+So I organized the README and JOURNAL
+
+**Time taken: 45 mins**
+
+*Total time from start: 17 hours 55 mins + 1 hour = 18 hours 55 mins*
 
